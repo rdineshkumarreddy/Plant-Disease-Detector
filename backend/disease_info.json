@@ -1,0 +1,59 @@
+{
+    "Apple___Apple_scab": {
+        "name": "Apple Scab",
+        "cause": "Fungus Venturia inaequalis. Thrives in cool, wet spring weather.",
+        "pesticides_chemical": ["Captan", "Mancozeb", "Myclobutanil"],
+        "pesticides_organic": ["Neem Oil", "Copper Fungicide", "Sulfur-based sprays"],
+        "dosage": "Apply 2 tablespoons per gallon of water every 7-10 days during rainy periods.",
+        "prevention": [
+            "Rake and destroy fallen leaves to reduce fungal spores.",
+            "Prune trees to improve air circulation.",
+            "Water at the base of the tree rather than overhead."
+        ],
+        "severity": "Moderate"
+    },
+    "Apple___healthy": {
+        "name": "Healthy Apple Leaf",
+        "cause": "Optimal growing conditions",
+        "pesticides_chemical": ["None needed"],
+        "pesticides_organic": ["None needed"],
+        "dosage": "N/A",
+        "prevention": ["Continue current care routine.", "Ensure adequate sunlight and water."],
+        "severity": "None"
+    },
+    "Tomato___Late_blight": {
+        "name": "Tomato Late Blight",
+        "cause": "Oomycete Phytophthora infestans. Driven by high humidity and moderate temperatures.",
+        "pesticides_chemical": ["Chlorothalonil", "Mancozeb"],
+        "pesticides_organic": ["Copper Fungicide", "Bacillus subtilis-based sprays"],
+        "dosage": "Apply 1-2 oz per gallon of water immediately after spotting. Repeat every 7 days.",
+        "prevention": [
+            "Ensure proper spacing between plants for airflow.",
+            "Avoid overhead watering.",
+            "Remove and destroy infected plants immediately."
+        ],
+        "severity": "Critical"
+    },
+    "Tomato___healthy": {
+        "name": "Healthy Tomato Leaf",
+        "cause": "Optimal growing conditions",
+        "pesticides_chemical": ["None needed"],
+        "pesticides_organic": ["None needed"],
+        "dosage": "N/A",
+        "prevention": ["Maintain consistent watering.", "Keep leaves dry where possible."],
+        "severity": "None"
+    },
+    "Potato___Early_blight": {
+        "name": "Potato Early Blight",
+        "cause": "Fungus Alternaria solani. Spreads during warm, humid weather.",
+        "pesticides_chemical": ["Azoxystrobin", "Chlorothalonil"],
+        "pesticides_organic": ["Copper fungicides", "Neem oil"],
+        "dosage": "Apply regularly according to packet instructions every 7-14 days.",
+        "prevention": [
+            "Practice crop rotation.",
+            "Avoid overhead irrigation.",
+            "Maintain proper plant nutrition."
+        ],
+        "severity": "Moderate"
+    }
+}
